@@ -113,15 +113,15 @@ export default function Hero() {
         </a>
       </div>
 
-      <div className="relative mx-auto h-[460px] w-full max-w-[570px] sm:h-[560px] lg:h-[650px]">
+      <div className="relative mx-auto mt-2 h-[340px] w-full max-w-[340px] sm:mt-0 sm:h-[560px] sm:max-w-[480px] lg:h-[650px] lg:max-w-[570px]">
         <Image
           src="/images/aria-portrait-new2.png"
           alt="Aria Esmaeilian"
           width={1536}
           height={1024}
           priority
-          sizes="(max-width: 768px) 100vw, 75vw"
-          className="absolute right-0 top-1/2 h-auto w-full max-w-none -translate-y-1/2 sm:w-[115%] lg:w-[150%]"
+          sizes="(max-width: 640px) 90vw, (max-width: 1024px) 75vw, 75vw"
+          className="absolute left-1/2 top-1/2 h-auto w-[125%] max-w-none -translate-x-1/2 -translate-y-1/2 sm:w-[115%] lg:left-auto lg:right-0 lg:w-[150%] lg:translate-x-0"
         />
       </div>
     </section>

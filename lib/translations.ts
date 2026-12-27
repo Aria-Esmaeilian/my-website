@@ -32,6 +32,28 @@ export const translations = {
       description: "A collection of my recent work.",
       creative: "Creative web app",
       dashboardUi: "Dashboard UI",
+
+      featured: "Featured Project",
+      moreTitle: "More Projects",
+      moreDescription:
+        "A closer look at other projects I've built while exploring modern web development.",
+      practice: "Practice Project",
+      advanced: "Advanced Project",
+      github: "View on GitHub",
+      digiMovies:
+        "A movie discovery platform featuring 250 IMDb titles, with genre, country and rating filters, sorting and pagination.",
+      wallex:
+        "A cryptocurrency market dashboard displaying live prices, market data and 24-hour price changes using the Wallex API.",
+      weather:
+        "A weather application with city search, current conditions, hourly forecasts and a seven-day forecast.",
+      login:
+        "A multi-page authentication application featuring registration, login, profile management and a dashboard.",
+      myCard:
+        "A React component-based profile card built with reusable components, props and Tailwind CSS.",
+      calculator:
+        "A responsive calculator built with JavaScript, supporting basic arithmetic operations and a clean interface.",
+      countdown:
+        "A countdown timer with start, pause and reset controls, displaying days, hours, minutes and seconds.",
     },
     about: {
       eyebrow: "A Little About Me",
@@ -128,6 +150,28 @@ export const translations = {
       description: "مجموعه‌ای از پروژه‌های اخیر من.",
       creative: "وب‌اپلیکیشن خلاقانه",
       dashboardUi: "رابط کاربری داشبورد",
+
+      featured: "پروژه شاخص",
+      moreTitle: "سایر پروژه‌ها",
+      moreDescription:
+        "نگاهی به پروژه‌های دیگری که در مسیر یادگیری و توسعه وب ساخته‌ام.",
+      practice: "پروژه تمرینی",
+      advanced: "پروژه تمرینی پیشرفته",
+      github: "مشاهده در گیت‌هاب",
+      digiMovies:
+        "پلتفرم جست‌وجو و بررسی ۲۵۰ فیلم برتر IMDb با قابلیت فیلتر بر اساس ژانر، کشور و امتیاز، مرتب‌سازی و صفحه‌بندی.",
+      wallex:
+        "داشبورد بازار ارزهای دیجیتال با نمایش قیمت‌ها، اطلاعات بازار و تغییرات ۲۴ ساعته با استفاده از API والکس.",
+      weather:
+        "اپلیکیشن هواشناسی با قابلیت جست‌وجوی شهر، نمایش وضعیت فعلی هوا و پیش‌بینی ساعتی و هفتگی.",
+      login:
+        "اپلیکیشن چندصفحه‌ای ثبت‌نام و ورود با مدیریت پروفایل، داشبورد کاربری و ارتباط با JSON Server.",
+      myCard:
+        "کارت پروفایل ساخته‌شده با React، با استفاده از کامپوننت‌های قابل استفاده مجدد، Props و Tailwind CSS.",
+      calculator:
+        "ماشین‌حساب واکنش‌گرا با JavaScript برای انجام محاسبات پایه و رابط کاربری ساده.",
+      countdown:
+        "تایمر شمارش معکوس با قابلیت شروع، توقف و بازنشانی و نمایش روز، ساعت، دقیقه و ثانیه.",
     },
     about: {
       eyebrow: "کمی درباره من",

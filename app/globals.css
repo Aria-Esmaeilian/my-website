@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "@fontsource-variable/estedad";
 
 :root {
   color-scheme: light;
@@ -47,10 +48,11 @@ body {
   margin: 0;
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-manrope), var(--font-vazirmatn), sans-serif;
+  font-family: var(--font-manrope), "Estedad Variable", sans-serif;
   transition:
     background-color 300ms ease,
     color 300ms ease;
+  word-spacing: 0px;
 }
 
 ::selection {
